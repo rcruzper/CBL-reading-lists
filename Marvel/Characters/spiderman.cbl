@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ReadingList>
   <Name>[Marvel] Spider-Man</Name>
-  <NumIssues>244</NumIssues>
+  <NumIssues>245</NumIssues>
   <Books>
     <Book Series="The Amazing Spider-Man" Number="1" Volume="2022" Year="2022">
       <Database IssueId="919313" VolumeId="142577" StoreDate="2022-04-27"/>
@@ -734,6 +734,9 @@
     </Book>
     <Book Series="The Amazing Spider-Man" Number="1004" Volume="2025" Year="2026">
       <Database IssueId="1200822" VolumeId="163325" StoreDate="2026-11-25"/>
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="1005" Volume="2025" Year="2026">
+      <Database IssueId="1203278" VolumeId="163325" StoreDate="2026-12-09"/>
     </Book>
   </Books>
 </ReadingList>
